@@ -1,4 +1,4 @@
-# Hi, I'm Andreza Costa 👋
+# Hi, I'm Andreza Silva 👋
 
 Data Analyst Trainee based in Porto, Portugal.
 
